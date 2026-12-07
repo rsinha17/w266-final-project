@@ -1,0 +1,12 @@
+{
+  "model": "bart_filtered",
+  "split": "test",
+  "examples": 600,
+  "max_new_tokens": 128,
+  "input_sha256": "3be2ac9bdfc5c1b3ee0ad5264a00f1dea5ab6913f2069ddd532491867a44e438",
+  "num_beams": 4,
+  "do_sample": false,
+  "length_penalty": 1.0,
+  "device": "mps",
+  "checkpoint_sha256": "1159f9730042457132be61ed317cc23d4a92232ae53c8aa15283a8637157761a"
+}

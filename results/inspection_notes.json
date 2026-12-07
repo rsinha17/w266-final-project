@@ -1,0 +1,105 @@
+{
+  "scope": "qualitative observations on the fixed 20-example sample, without adequacy ratings or population error-rate estimates",
+  "examples": [
+    {
+      "id": "romeojuliet:146",
+      "note": "both bart models and llama retain the arrival and request for news. both bart outputs omit the affectionate address. llama replaces it with dear.",
+      "gemma_note": "retains the arrival and news request, with dear replacing the affectionate address."
+    },
+    {
+      "id": "romeojuliet:1369",
+      "note": "raw bart drops the death threat and condition. filtered bart retains those clauses but omits the identity rationale. llama retains more source detail. the reference omits the orchard-wall clause.",
+      "gemma_note": "retains the wall difficulty, death threat, identity rationale and condition about relatives finding the listener."
+    },
+    {
+      "id": "romeojuliet:197",
+      "note": "both bart outputs insert no and reverse the husband's presence. llama preserves the positive statement but drops the explicit waiting sense.",
+      "gemma_note": "preserves the positive husband statement and explicit waiting sense."
+    },
+    {
+      "id": "romeojuliet:1096",
+      "note": "both bart outputs replace hath with has and retain the relations. llama invents a daughter and changes my son to her son. taken her breath away also weakens the explicit death reading.",
+      "gemma_note": "retains my son and her but removes grief as the intervening cause of stopped breathing."
+    },
+    {
+      "id": "romeojuliet:459",
+      "note": "both bart outputs contain malformed murder-doting and banishable. raw bart inserts a negated speech condition. llama appears to address Juliet and changes the love relation to loved me, altering the hypothetical comparison.",
+      "gemma_note": "retains the conditional comparison and more clauses than the reference. interprets measuring the unmade grave as measuring its depth."
+    },
+    {
+      "id": "romeojuliet:1387",
+      "note": "raw bart drops exchange. filtered bart adds an awkward your exchange. llama supplies a concise exchange-of-promises rewrite. the reference appears to correspond to a different clause.",
+      "gemma_note": "retains the exchange of faithful promises. the reference appears to correspond to a different clause."
+    },
+    {
+      "id": "romeojuliet:960",
+      "note": "llama makes the holiday-to-shop-closure connection explicit. bart's being on holiday is less clear about whether the day or the person is on holiday.",
+      "gemma_note": "retains the holiday as the reason the shop is closed."
+    },
+    {
+      "id": "romeojuliet:1034",
+      "note": "both bart outputs replace the fair with fairies. llama uses truth, also changing the hidden beauty reference. the supplied reference does not align closely with the source.",
+      "gemma_note": "renders the fair as beauty, retaining the concealment relation."
+    },
+    {
+      "id": "romeojuliet:128",
+      "note": "both bart outputs leave malformed prating and fainting clauses. llama rewrites the rejection of Paris but interprets the knife phrase as causing trouble and changes the initial person to you.",
+      "gemma_note": "interprets lay knife aboard as starting a fight, changing the intended amorous pursuit."
+    },
+    {
+      "id": "romeojuliet:206",
+      "note": "raw bart weakens the use of the sword as the instrument. filtered bart changes separating the men to joining the speaker. llama changes helping the speaker separate them to keeping them away from the speaker.",
+      "gemma_note": "changes helping the speaker separate the men into separating the men from the speaker."
+    },
+    {
+      "id": "tempest:144",
+      "note": "both bart models and llama replace yea with yes and match the reference.",
+      "gemma_note": "replaces yea with yes and matches the reference."
+    },
+    {
+      "id": "tempest:238",
+      "note": "bart retains faith as an interjection. llama changes it to honestly and retains the reassurance.",
+      "gemma_note": "renders the reassurance with trust me and nothing to fear."
+    },
+    {
+      "id": "tempest:855",
+      "note": "raw bart retains distinctly. filtered bart and llama interpret it as loud. neither conveys the speech-like quality in the reference, though the isolated source leaves that interpretation ambiguous.",
+      "gemma_note": "interprets distinctly as very loudly. does not convey the speech-like quality in the reference, though the isolated source is ambiguous."
+    },
+    {
+      "id": "tempest:52",
+      "note": "bart retains fishing and collecting wood but drops enough. llama omits fishing and repeats the wood-gathering idea.",
+      "gemma_note": "changes fish for thee to find you. retains gathering enough wood."
+    },
+    {
+      "id": "tempest:922",
+      "note": "both bart outputs retain bear off any weather. llama modernizes the protection phrase but adds us, which is not explicit in the isolated source.",
+      "gemma_note": "modernizes bear off weather as protection from weather without adding a person."
+    },
+    {
+      "id": "tempest:512",
+      "note": "bart changes the pronoun but retains the archaic mark me idiom. llama expresses the intended request for attention.",
+      "gemma_note": "renders mark me as listen to me."
+    },
+    {
+      "id": "tempest:317",
+      "note": "both bart models and llama give the same concise wish for peace. the reference adds feeling better, which is not explicit in the isolated source.",
+      "gemma_note": "retains the wish for peace without the reference addition about feeling better."
+    },
+    {
+      "id": "tempest:232",
+      "note": "both bart models omit reporting the event. llama retains reporting, location and timing.",
+      "gemma_note": "retains reporting, location and present timing."
+    },
+    {
+      "id": "tempest:149",
+      "note": "bart changes naught and shall but leaves brine and quick freshes. llama rewrites these as saltwater and fresh water, though it does not explicitly identify springs.",
+      "gemma_note": "rewrites brine and quick freshes as salt water and fresh water, without explicitly naming springs."
+    },
+    {
+      "id": "tempest:59",
+      "note": "both bart outputs retain willingness to exchange sea for land. llama inserts a refusal and reverses that meaning. the reference is truncated, making full-reference agreement unreliable for this example.",
+      "gemma_note": "retains willingness to exchange sea for land but changes a thousand furlongs to a thousand miles, changing the unit."
+    }
+  ]
+}

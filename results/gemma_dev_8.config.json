@@ -1,0 +1,22 @@
+{
+  "model": "gemma",
+  "split": "dev",
+  "examples": 8,
+  "max_new_tokens": 128,
+  "input_sha256": "6051d3c9d254841b4ba3fc6a8c724318af65dc159a6670b111b0a6c93e09a673",
+  "repository": "mlx-community/gemma-2-9b-it-4bit",
+  "revision": "ff12eb39da2cd9b3b0f4b4f9ffb274603f05bb29",
+  "temperature": 0,
+  "quantization": "4-bit, group size 64",
+  "instruction": "Rewrite the Shakespearean text in clear modern English. Preserve its meaning, names, negation and details. Return only the rewritten text. Do not explain it or add information.",
+  "demonstration_ids": [
+    "antony-and-cleopatra:12",
+    "hamlet:150",
+    "merchant:3"
+  ],
+  "instruction_role": "first_user",
+  "eos_token_ids": [
+    1,
+    107
+  ]
+}

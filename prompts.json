@@ -1,0 +1,20 @@
+{
+  "demonstration_ids": [
+    "antony-and-cleopatra:12",
+    "hamlet:150",
+    "merchant:3"
+  ],
+  "selection": "first eligible pair from each named training play with 8-22 source words and an archaic pronoun or verb",
+  "validation_format_check": {
+    "split": "dev",
+    "examples": 8,
+    "empty_outputs": 0,
+    "token_limit_hits": 0,
+    "extra_explanation_observed": false,
+    "prompt_changed": false,
+    "models": [
+      "llama",
+      "gemma"
+    ]
+  }
+}

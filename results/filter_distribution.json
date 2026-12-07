@@ -1,0 +1,68 @@
+{
+  "raw": {
+    "n": 15517,
+    "mean_source_words": 10.895276148740091,
+    "identical_pairs": 668,
+    "source_has_thou_thee_thy": 1802,
+    "by_play": {
+      "antony-and-cleopatra": 1471,
+      "asyoulikeit": 1009,
+      "errors": 698,
+      "hamlet": 1071,
+      "henryv": 1001,
+      "juliuscaesar": 1218,
+      "lear": 1463,
+      "merchant": 984,
+      "msnd": 775,
+      "muchado": 1044,
+      "othello": 1525,
+      "richardiii": 1286,
+      "shrew": 921,
+      "twelfthnight": 1051
+    }
+  },
+  "retained": {
+    "n": 11152,
+    "mean_source_words": 11.162661406025824,
+    "identical_pairs": 668,
+    "source_has_thou_thee_thy": 1092,
+    "by_play": {
+      "antony-and-cleopatra": 1097,
+      "asyoulikeit": 769,
+      "errors": 493,
+      "hamlet": 617,
+      "henryv": 835,
+      "juliuscaesar": 1019,
+      "lear": 964,
+      "merchant": 745,
+      "msnd": 567,
+      "muchado": 772,
+      "othello": 974,
+      "richardiii": 992,
+      "shrew": 645,
+      "twelfthnight": 663
+    }
+  },
+  "rejected": {
+    "n": 4365,
+    "mean_source_words": 10.212142038946162,
+    "identical_pairs": 0,
+    "source_has_thou_thee_thy": 710,
+    "by_play": {
+      "antony-and-cleopatra": 374,
+      "asyoulikeit": 240,
+      "errors": 205,
+      "hamlet": 454,
+      "henryv": 166,
+      "juliuscaesar": 199,
+      "lear": 499,
+      "merchant": 239,
+      "msnd": 208,
+      "muchado": 272,
+      "othello": 551,
+      "richardiii": 294,
+      "shrew": 276,
+      "twelfthnight": 388
+    }
+  }
+}

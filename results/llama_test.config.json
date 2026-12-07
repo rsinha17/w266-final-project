@@ -1,0 +1,17 @@
+{
+  "model": "llama",
+  "split": "test",
+  "examples": 600,
+  "max_new_tokens": 128,
+  "input_sha256": "3be2ac9bdfc5c1b3ee0ad5264a00f1dea5ab6913f2069ddd532491867a44e438",
+  "repository": "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "revision": "241a666dad6cb93c8ff213d39a7f34a36bf26db4",
+  "temperature": 0,
+  "quantization": "4-bit, group size 64",
+  "instruction": "Rewrite the Shakespearean text in clear modern English. Preserve its meaning, names, negation and details. Return only the rewritten text. Do not explain it or add information.",
+  "demonstration_ids": [
+    "antony-and-cleopatra:12",
+    "hamlet:150",
+    "merchant:3"
+  ]
+}

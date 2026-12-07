@@ -1,0 +1,77 @@
+{
+  "data_revision": "ced63d473620e0f301ff87fbe14bdd99d5d9b2c4",
+  "seed": 266,
+  "max_bart_tokens": 128,
+  "raw_pairs": 21079,
+  "raw_by_play": {
+    "antony-and-cleopatra": 1706,
+    "asyoulikeit": 1103,
+    "errors": 755,
+    "hamlet": 1267,
+    "henryv": 1066,
+    "juliuscaesar": 1396,
+    "lear": 1722,
+    "macbeth": 980,
+    "merchant": 1085,
+    "msnd": 856,
+    "muchado": 1144,
+    "othello": 1854,
+    "richardiii": 1427,
+    "romeojuliet": 1462,
+    "shrew": 1080,
+    "tempest": 958,
+    "twelfthnight": 1218
+  },
+  "excluded": {
+    "under_three_words": 1903,
+    "over_128_bart_tokens": 5,
+    "duplicate_or_overlap_test": 19,
+    "duplicate_or_overlap_dev": 20,
+    "duplicate_or_overlap_train": 578
+  },
+  "eligible_by_split": {
+    "test": 2172,
+    "dev": 865,
+    "train": 15517
+  },
+  "train": 15517,
+  "train_filtered": 11152,
+  "dev": 256,
+  "test": 600,
+  "train_plays": [
+    "antony-and-cleopatra",
+    "asyoulikeit",
+    "errors",
+    "hamlet",
+    "henryv",
+    "juliuscaesar",
+    "lear",
+    "merchant",
+    "msnd",
+    "muchado",
+    "othello",
+    "richardiii",
+    "shrew",
+    "twelfthnight"
+  ],
+  "dev_play": "macbeth",
+  "test_by_play": {
+    "romeojuliet": 300,
+    "tempest": 300
+  },
+  "filter": {
+    "min_cosine": 0.5,
+    "max_word_length_ratio": 2.5,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "train_alignment_cosine_quantiles": {
+    "0": -0.014386339113116264,
+    "10": 0.32478495836257937,
+    "25": 0.4809158742427826,
+    "50": 0.6565617322921753,
+    "75": 0.809491753578186,
+    "90": 0.9205229997634887,
+    "100": 1.000000238418579
+  }
+}

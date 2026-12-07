@@ -1,0 +1,129 @@
+{
+  "source": "Folger Shakespeare Library, Early Modern English Drama",
+  "source_url": "https://emed.folger.edu/research-resources/data",
+  "download_url": "https://emed.folger.edu/sites/default/files/EMED-MarloweCorpus-SpokenText.zip",
+  "edition_notes_url": "https://emed.folger.edu/featured-plays",
+  "terms_url": "https://emed.folger.edu/content/terms-of-use",
+  "archive_sha256": "ed513966348d12b20449fd6b4eeeb4a46291b83d38cb86e60c0fa64e6a9c2cfb",
+  "plays": 7,
+  "word_tokens": 109702,
+  "nonempty_lines": 14485,
+  "word_definition": "lowercase Unicode word sequences, as in prepare.key",
+  "archive_content": "seven spoken-text files with regularized spelling, no modern-English reference files",
+  "modernization_pairs": 0,
+  "decision": "retain as a broader source-data candidate, exclude from supervised training and reference-based evaluation",
+  "files": [
+    {
+      "file": "EMED-1Tam-3-spokentext.txt",
+      "play": "Tamburlaine the Great, part 1",
+      "sha256": "54a607f103a05771df9d117d858d1d1b318fa1bd0f96d50a41d9f5e28c26dd6d",
+      "bytes": 99563,
+      "word_tokens": 17387,
+      "nonempty_lines": 2334,
+      "archaic_counts": {
+        "thou": 75,
+        "thee": 63,
+        "thy": 103,
+        "hath": 26,
+        "doth": 17,
+        "loveth": 0
+      }
+    },
+    {
+      "file": "EMED-2Tam-3-spokentext.txt",
+      "play": "Tamburlaine the Great, part 2",
+      "sha256": "7f148767ff178103f2f8add29f3e567fbfcd51315647dc2a5d6c86dd79f63f6c",
+      "bytes": 100786,
+      "word_tokens": 17709,
+      "nonempty_lines": 2352,
+      "archaic_counts": {
+        "thou": 82,
+        "thee": 58,
+        "thy": 110,
+        "hath": 40,
+        "doth": 8,
+        "loveth": 0
+      }
+    },
+    {
+      "file": "EMED-Dido-3-spokentext.txt",
+      "play": "Dido, Queen of Carthage",
+      "sha256": "86e2793b4d9855fa0052c97efd015d3b4ebbbbe43b5bdec442045bc48f2c0187",
+      "bytes": 73062,
+      "word_tokens": 13770,
+      "nonempty_lines": 1738,
+      "archaic_counts": {
+        "thou": 112,
+        "thee": 71,
+        "thy": 100,
+        "hath": 31,
+        "doth": 13,
+        "loveth": 1
+      }
+    },
+    {
+      "file": "EMED-DrFaust-3-spokentext.txt",
+      "play": "Doctor Faustus",
+      "sha256": "4a952d5ac3e7b2a10bb1aa33235d7d2810b3dd18cef66d8e19efa4c050eaf11a",
+      "bytes": 63974,
+      "word_tokens": 11582,
+      "nonempty_lines": 1449,
+      "archaic_counts": {
+        "thou": 120,
+        "thee": 73,
+        "thy": 55,
+        "hath": 26,
+        "doth": 9,
+        "loveth": 0
+      }
+    },
+    {
+      "file": "EMED-Ed2-3-spokentext.txt",
+      "play": "Edward the Second",
+      "sha256": "0db4b644fcf1378a7235f8009e87c3fdf692dc1bbb11fc3526dae4339e6f9c2a",
+      "bytes": 114061,
+      "word_tokens": 20838,
+      "nonempty_lines": 2754,
+      "archaic_counts": {
+        "thou": 155,
+        "thee": 84,
+        "thy": 120,
+        "hath": 46,
+        "doth": 11,
+        "loveth": 0
+      }
+    },
+    {
+      "file": "EMED-JoM-3-spokentext.txt",
+      "play": "The Jew of Malta",
+      "sha256": "6119784732bec79babd9ed678097881b9f42832147954cae173cb9f4ef993678",
+      "bytes": 100800,
+      "word_tokens": 18680,
+      "nonempty_lines": 2420,
+      "archaic_counts": {
+        "thou": 150,
+        "thee": 85,
+        "thy": 98,
+        "hath": 17,
+        "doth": 12,
+        "loveth": 0
+      }
+    },
+    {
+      "file": "EMED-MP-3-spokentext.txt",
+      "play": "The Massacre at Paris",
+      "sha256": "23ae24e8039b92da3317a7ac0471f5616ce680e5325fe05d6e65978c255095f6",
+      "bytes": 53526,
+      "word_tokens": 9736,
+      "nonempty_lines": 1438,
+      "archaic_counts": {
+        "thou": 58,
+        "thee": 28,
+        "thy": 42,
+        "hath": 31,
+        "doth": 16,
+        "loveth": 0
+      }
+    }
+  ]
+}

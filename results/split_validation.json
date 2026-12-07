@@ -1,0 +1,10 @@
+{
+  "train_dev_text_overlap": 0,
+  "train_dev_play_overlap": 0,
+  "train_test_text_overlap": 0,
+  "train_test_play_overlap": 0,
+  "dev_test_text_overlap": 0,
+  "dev_test_play_overlap": 0,
+  "filtered_is_training_subset": true,
+  "test_size": 600
+}

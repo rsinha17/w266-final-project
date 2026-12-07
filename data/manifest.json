@@ -1,0 +1,210 @@
+{
+  "repository": "https://github.com/cocoxu/Shakespeare",
+  "revision": "ced63d473620e0f301ff87fbe14bdd99d5d9b2c4",
+  "files": [
+    {
+      "path": "data/align/plays/merged/antony-and-cleopatra_modern.snt.aligned",
+      "sha256": "a9318642bda5810eda6e5421cd6b67a881f5c249d7fc8e5a3d8f8e095d4327fa",
+      "bytes": 75486,
+      "lines": 1706
+    },
+    {
+      "path": "data/align/plays/merged/antony-and-cleopatra_original.snt.aligned",
+      "sha256": "162166072470a6ea534519d82702755fa10dc47bb1bed71c5577676efb623139",
+      "bytes": 79461,
+      "lines": 1706
+    },
+    {
+      "path": "data/align/plays/merged/asyoulikeit_modern.snt.aligned",
+      "sha256": "01ec8bb29b4a8da7bc659e79f59440b6a239a806cec8899ae7745968dfe7b5cb",
+      "bytes": 60145,
+      "lines": 1103
+    },
+    {
+      "path": "data/align/plays/merged/asyoulikeit_original.snt.aligned",
+      "sha256": "f282ceee1cfebc95d7c957fc7cc9fccc0d5d2191b5a160c661df7a44c91b930f",
+      "bytes": 62465,
+      "lines": 1103
+    },
+    {
+      "path": "data/align/plays/merged/errors_modern.snt.aligned",
+      "sha256": "53513beae5aa2a76a548167745e57f7d571a545152227c9e1d9440ac066cc4df",
+      "bytes": 36996,
+      "lines": 755
+    },
+    {
+      "path": "data/align/plays/merged/errors_original.snt.aligned",
+      "sha256": "d7f79edf467981abf07bd388679643fc81bdce2b2ccb4b01a59931515cb3b067",
+      "bytes": 41217,
+      "lines": 755
+    },
+    {
+      "path": "data/align/plays/merged/hamlet_modern.snt.aligned",
+      "sha256": "ab05de53cadf83a2e7ed7491dc5396b55e650c2b233a37f2896d9c603275695f",
+      "bytes": 54751,
+      "lines": 1267
+    },
+    {
+      "path": "data/align/plays/merged/hamlet_original.snt.aligned",
+      "sha256": "d95f4fdcccce198d7020ed60cea2cb507da5344097199254383aa10336db4183",
+      "bytes": 59113,
+      "lines": 1267
+    },
+    {
+      "path": "data/align/plays/merged/henryv_modern.snt.aligned",
+      "sha256": "c5b8f9dfbfefcc92b52036b3ed1cab9f9a9760a68a2f0f8b484759daad87cbd1",
+      "bytes": 72378,
+      "lines": 1066
+    },
+    {
+      "path": "data/align/plays/merged/henryv_original.snt.aligned",
+      "sha256": "b75696562a1e16e6ab1b3eac7f1ed54643a87bb30b220b4dbb93878cd9294777",
+      "bytes": 79016,
+      "lines": 1066
+    },
+    {
+      "path": "data/align/plays/merged/juliuscaesar_modern.snt.aligned",
+      "sha256": "992359fca7a9524703b917627b384ff87ae10debef8495a51e711f1a763fd991",
+      "bytes": 70361,
+      "lines": 1396
+    },
+    {
+      "path": "data/align/plays/merged/juliuscaesar_original.snt.aligned",
+      "sha256": "6757661ffbbaccb7895f807834882ad2f91ec5638660949204982d6218e23a1d",
+      "bytes": 69384,
+      "lines": 1396
+    },
+    {
+      "path": "data/align/plays/merged/lear_modern.snt.aligned",
+      "sha256": "dc888ff51bbfd84d0da74994517450a911c2322e1f52a508358ce8f3299a8652",
+      "bytes": 77412,
+      "lines": 1722
+    },
+    {
+      "path": "data/align/plays/merged/lear_original.snt.aligned",
+      "sha256": "81516f1ffccdceff74cf3191957b5ce34b8d35f7dadc08ff68918d1bc5ddae4c",
+      "bytes": 77942,
+      "lines": 1722
+    },
+    {
+      "path": "data/align/plays/merged/macbeth_modern.snt.aligned",
+      "sha256": "da82289bb912483fbbe93d5702e39859f3e9336446897d8c7bdf4ecb585ef6ca",
+      "bytes": 46084,
+      "lines": 980
+    },
+    {
+      "path": "data/align/plays/merged/macbeth_original.snt.aligned",
+      "sha256": "11deae4ec27b7536bffc329b8851776603baf7c65ca9089c229c85776881ee77",
+      "bytes": 46637,
+      "lines": 980
+    },
+    {
+      "path": "data/align/plays/merged/merchant_modern.snt.aligned",
+      "sha256": "43c73dc304c92766863ecf4164edabba948b7589dd4d7ace3dc5a89fdaf678c3",
+      "bytes": 57382,
+      "lines": 1085
+    },
+    {
+      "path": "data/align/plays/merged/merchant_original.snt.aligned",
+      "sha256": "c4ec284a37db6c52e9b3b09b26dd2875f1ba5f4a3d85e49bcdb5e457c73c3db3",
+      "bytes": 62577,
+      "lines": 1085
+    },
+    {
+      "path": "data/align/plays/merged/msnd_modern.snt.aligned",
+      "sha256": "9199a80da5ae896d48dadfd206cd5a7041230a06d10d07664067e7b33c278c75",
+      "bytes": 45989,
+      "lines": 856
+    },
+    {
+      "path": "data/align/plays/merged/msnd_original.snt.aligned",
+      "sha256": "92f01f3209e42edde41e8fd967f4a92a27dc131bfb4c781154494f461477131d",
+      "bytes": 44049,
+      "lines": 856
+    },
+    {
+      "path": "data/align/plays/merged/muchado_modern.snt.aligned",
+      "sha256": "adb803a771d525d2ed7e6400af2be93d074b5ac4c1587aa71b982ec4fbed1350",
+      "bytes": 59746,
+      "lines": 1144
+    },
+    {
+      "path": "data/align/plays/merged/muchado_original.snt.aligned",
+      "sha256": "5024339a9f639c415d6c764e996415bb2d21cc24878bcc1d34697bc96b138f6d",
+      "bytes": 61435,
+      "lines": 1144
+    },
+    {
+      "path": "data/align/plays/merged/othello_modern.snt.aligned",
+      "sha256": "13b8754d021e67b19acfe3c9cf5bfabe45a629a6257b9f423f56ab1141955c50",
+      "bytes": 76553,
+      "lines": 1854
+    },
+    {
+      "path": "data/align/plays/merged/othello_original.snt.aligned",
+      "sha256": "a8c6657bd4a001f8b9b48b84b59647194eb3944feda229e850471dfe468bf377",
+      "bytes": 84548,
+      "lines": 1854
+    },
+    {
+      "path": "data/align/plays/merged/richardiii_modern.snt.aligned",
+      "sha256": "58660c57a314dd7b7970b59580f326363214e517670fe9e64783e729e0576cd3",
+      "bytes": 75714,
+      "lines": 1427
+    },
+    {
+      "path": "data/align/plays/merged/richardiii_original.snt.aligned",
+      "sha256": "3d37b9b210f2019721bfb4baba66105f0828712fedbb853d635425ac1fae0e6e",
+      "bytes": 84066,
+      "lines": 1427
+    },
+    {
+      "path": "data/align/plays/merged/romeojuliet_modern.snt.aligned",
+      "sha256": "e19611efe81ce01b86900312c219c40c3df8bf7fc0c9d716e5e7b981a2556522",
+      "bytes": 65670,
+      "lines": 1462
+    },
+    {
+      "path": "data/align/plays/merged/romeojuliet_original.snt.aligned",
+      "sha256": "46229ae89e7aeedb0b4199f541a557d410df7cc503f36dc6d2923562c82feeb8",
+      "bytes": 68617,
+      "lines": 1462
+    },
+    {
+      "path": "data/align/plays/merged/shrew_modern.snt.aligned",
+      "sha256": "277db777dec84bdc0b0d019bef88a6c4ed770e035bd31a58b2d8a02a94d1e848",
+      "bytes": 49000,
+      "lines": 1080
+    },
+    {
+      "path": "data/align/plays/merged/shrew_original.snt.aligned",
+      "sha256": "f66cfd9cace0b8b8aab5f412ceb01acb6498f16dbbbf2474714be3fff03a6819",
+      "bytes": 52882,
+      "lines": 1080
+    },
+    {
+      "path": "data/align/plays/merged/tempest_modern.snt.aligned",
+      "sha256": "debb5342a60a2bf44988d4ebdf22d40bc61122fd192ac24fce0a8b674518ce9f",
+      "bytes": 48765,
+      "lines": 958
+    },
+    {
+      "path": "data/align/plays/merged/tempest_original.snt.aligned",
+      "sha256": "a3322b1603162a13e28d2dcab2f862498cc8b93654b874472ae18caada1d2371",
+      "bytes": 48650,
+      "lines": 958
+    },
+    {
+      "path": "data/align/plays/merged/twelfthnight_modern.snt.aligned",
+      "sha256": "304deee921b1098c2c85808433290541254a35fef76a0cb17b41aeae122b9aeb",
+      "bytes": 54796,
+      "lines": 1218
+    },
+    {
+      "path": "data/align/plays/merged/twelfthnight_original.snt.aligned",
+      "sha256": "ac9f27fd3c5e65ae5798f89d4f92d7105f35667f8c7d806868ca4fe3ac1e9826",
+      "bytes": 56386,
+      "lines": 1218
+    }
+  ]
+}

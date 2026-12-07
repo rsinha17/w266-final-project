@@ -1,0 +1,26 @@
+{
+  "selection": "10 uniform random examples per test play using Python random.Random(266), selected before inspecting other systems",
+  "ids": [
+    "romeojuliet:146",
+    "romeojuliet:1369",
+    "romeojuliet:197",
+    "romeojuliet:1096",
+    "romeojuliet:459",
+    "romeojuliet:1387",
+    "romeojuliet:960",
+    "romeojuliet:1034",
+    "romeojuliet:128",
+    "romeojuliet:206",
+    "tempest:144",
+    "tempest:238",
+    "tempest:855",
+    "tempest:52",
+    "tempest:922",
+    "tempest:512",
+    "tempest:317",
+    "tempest:232",
+    "tempest:149",
+    "tempest:59"
+  ],
+  "purpose": "qualitative error inspection, not a human-rating study"
+}

@@ -1,0 +1,63 @@
+{
+  "train_sentences": 29698,
+  "omitted_identical_pairs": 668,
+  "dev_sentences": 512,
+  "dev_accuracy": 0.791015625,
+  "dev_macro_f1": 0.7909765543028291,
+  "dev_confusion_matrix": [
+    [
+      199,
+      57
+    ],
+    [
+      50,
+      206
+    ]
+  ],
+  "shakespeare_features": [
+    " 't",
+    " o ",
+    "thou ",
+    "hou ",
+    "hee",
+    "thee",
+    " thy",
+    " thy ",
+    " thee",
+    "hath",
+    " hath",
+    " 't ",
+    "hath ",
+    "tis ",
+    "tis"
+  ],
+  "modern_features": [
+    "n't",
+    "n't ",
+    " i'",
+    "'m ",
+    "i'm",
+    "i'm ",
+    " i'm ",
+    " i'm",
+    "'t ",
+    " it'",
+    "it'",
+    "'ve ",
+    "'ve",
+    "has ",
+    "'s "
+  ],
+  "parameters": {
+    "normalization": "NFKC, whitespace, straight quotes, lowercase",
+    "analyzer": "char_wb",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "min_df": 3,
+    "max_features": 50000,
+    "sublinear_tf": true,
+    "C": 1.0
+  }
+}

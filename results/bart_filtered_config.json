@@ -1,0 +1,21 @@
+{
+  "train": "train_filtered",
+  "name": "bart_filtered",
+  "steps": 1000,
+  "batch_size": 8,
+  "accumulate": 4,
+  "seed": 266,
+  "eval_every": 250,
+  "benchmark": false,
+  "model": "facebook/bart-base",
+  "revision": "aadd2ab0ae0c8268c7c9693540e9904811f36177",
+  "device": "mps",
+  "learning_rate": 3e-05,
+  "weight_decay": 0.01,
+  "warmup_steps": 60,
+  "dtype": "float32",
+  "train_examples": 11152,
+  "dev_examples": 256,
+  "torch": "2.14.0",
+  "effective_batch_size": 32
+}

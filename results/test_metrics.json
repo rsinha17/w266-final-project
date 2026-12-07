@@ -1,0 +1,411 @@
+{
+  "split": "test",
+  "n": 600,
+  "metrics": {
+    "copy": {
+      "all": {
+        "n": 600,
+        "bleu": 15.265450753341131,
+        "chrf_pp": 36.92934260366735,
+        "modern_percent": 14.666666666666666,
+        "mean_modern_probability": 0.2681595052399153,
+        "source_cosine": 1.0,
+        "reference_cosine": 0.6345223188400269,
+        "copy_percent": 100.0,
+        "archaic_percent": 22.833333333333332,
+        "source_archaic_n": 137,
+        "marker_retention_percent": 100.0,
+        "word_length_ratio": 1.0
+      },
+      "by_play": {
+        "romeojuliet": {
+          "n": 300,
+          "bleu": 18.027934220360287,
+          "chrf_pp": 40.3135309273613,
+          "modern_percent": 14.000000000000002,
+          "mean_modern_probability": 0.2597630556535382,
+          "source_cosine": 1.0,
+          "reference_cosine": 0.6568337082862854,
+          "copy_percent": 100.0,
+          "archaic_percent": 27.0,
+          "source_archaic_n": 81,
+          "marker_retention_percent": 100.0,
+          "word_length_ratio": 1.0
+        },
+        "tempest": {
+          "n": 300,
+          "bleu": 12.258562216731915,
+          "chrf_pp": 33.70778105844908,
+          "modern_percent": 15.333333333333332,
+          "mean_modern_probability": 0.2765559548262924,
+          "source_cosine": 1.0,
+          "reference_cosine": 0.6122109889984131,
+          "copy_percent": 100.0,
+          "archaic_percent": 18.666666666666668,
+          "source_archaic_n": 56,
+          "marker_retention_percent": 100.0,
+          "word_length_ratio": 1.0
+        }
+      }
+    },
+    "bart_raw": {
+      "all": {
+        "n": 600,
+        "bleu": 23.182328886730385,
+        "chrf_pp": 40.98319608654191,
+        "modern_percent": 63.66666666666667,
+        "mean_modern_probability": 0.6114670469449358,
+        "source_cosine": 0.8571090698242188,
+        "reference_cosine": 0.6598890423774719,
+        "copy_percent": 19.666666666666664,
+        "archaic_percent": 0.5,
+        "source_archaic_n": 137,
+        "marker_retention_percent": 2.18978102189781,
+        "word_length_ratio": 0.9458536585365853
+      },
+      "by_play": {
+        "romeojuliet": {
+          "n": 300,
+          "bleu": 27.08765905269245,
+          "chrf_pp": 44.502542260497776,
+          "modern_percent": 64.0,
+          "mean_modern_probability": 0.6143154572430347,
+          "source_cosine": 0.8629831671714783,
+          "reference_cosine": 0.6779415607452393,
+          "copy_percent": 19.333333333333332,
+          "archaic_percent": 0.33333333333333337,
+          "source_archaic_n": 81,
+          "marker_retention_percent": 1.2345679012345678,
+          "word_length_ratio": 0.9451612903225807
+        },
+        "tempest": {
+          "n": 300,
+          "bleu": 19.25204948073572,
+          "chrf_pp": 37.63388971211312,
+          "modern_percent": 63.33333333333333,
+          "mean_modern_probability": 0.608618636646837,
+          "source_cosine": 0.8512349724769592,
+          "reference_cosine": 0.6418365240097046,
+          "copy_percent": 20.0,
+          "archaic_percent": 0.6666666666666667,
+          "source_archaic_n": 56,
+          "marker_retention_percent": 3.571428571428571,
+          "word_length_ratio": 0.9465573770491803
+        }
+      }
+    },
+    "bart_filtered": {
+      "all": {
+        "n": 600,
+        "bleu": 23.723474162326305,
+        "chrf_pp": 41.70039095000146,
+        "modern_percent": 64.16666666666667,
+        "mean_modern_probability": 0.609919047082069,
+        "source_cosine": 0.8661208152770996,
+        "reference_cosine": 0.6619243621826172,
+        "copy_percent": 20.333333333333332,
+        "archaic_percent": 0.6666666666666667,
+        "source_archaic_n": 137,
+        "marker_retention_percent": 2.9197080291970803,
+        "word_length_ratio": 0.968130081300813
+      },
+      "by_play": {
+        "romeojuliet": {
+          "n": 300,
+          "bleu": 27.004764686283515,
+          "chrf_pp": 45.729280979328166,
+          "modern_percent": 65.0,
+          "mean_modern_probability": 0.6180954888468813,
+          "source_cosine": 0.8707811236381531,
+          "reference_cosine": 0.6855865716934204,
+          "copy_percent": 20.0,
+          "archaic_percent": 0.6666666666666667,
+          "source_archaic_n": 81,
+          "marker_retention_percent": 2.4691358024691357,
+          "word_length_ratio": 0.9841935483870968
+        },
+        "tempest": {
+          "n": 300,
+          "bleu": 19.335639390160896,
+          "chrf_pp": 37.84150756945847,
+          "modern_percent": 63.33333333333333,
+          "mean_modern_probability": 0.6017426053172567,
+          "source_cosine": 0.8614603877067566,
+          "reference_cosine": 0.6382620930671692,
+          "copy_percent": 20.666666666666668,
+          "archaic_percent": 0.6666666666666667,
+          "source_archaic_n": 56,
+          "marker_retention_percent": 3.571428571428571,
+          "word_length_ratio": 0.9518032786885245
+        }
+      }
+    },
+    "llama": {
+      "all": {
+        "n": 600,
+        "bleu": 21.183915522133084,
+        "chrf_pp": 43.04460789720439,
+        "modern_percent": 75.66666666666667,
+        "mean_modern_probability": 0.6876481408294658,
+        "source_cosine": 0.7298929691314697,
+        "reference_cosine": 0.6881678700447083,
+        "copy_percent": 3.6666666666666665,
+        "archaic_percent": 0.0,
+        "source_archaic_n": 137,
+        "marker_retention_percent": 0.0,
+        "word_length_ratio": 1.0933333333333333
+      },
+      "by_play": {
+        "romeojuliet": {
+          "n": 300,
+          "bleu": 23.89748328490497,
+          "chrf_pp": 45.9776784783264,
+          "modern_percent": 78.0,
+          "mean_modern_probability": 0.6974227353637513,
+          "source_cosine": 0.7396723031997681,
+          "reference_cosine": 0.7013651728630066,
+          "copy_percent": 4.333333333333334,
+          "archaic_percent": 0.0,
+          "source_archaic_n": 81,
+          "marker_retention_percent": 0.0,
+          "word_length_ratio": 1.0887096774193548
+        },
+        "tempest": {
+          "n": 300,
+          "bleu": 18.318890031302377,
+          "chrf_pp": 40.25556753765958,
+          "modern_percent": 73.33333333333333,
+          "mean_modern_probability": 0.6778735462951803,
+          "source_cosine": 0.7201136946678162,
+          "reference_cosine": 0.6749706268310547,
+          "copy_percent": 3.0,
+          "archaic_percent": 0.0,
+          "source_archaic_n": 56,
+          "marker_retention_percent": 0.0,
+          "word_length_ratio": 1.098032786885246
+        }
+      }
+    },
+    "gemma": {
+      "all": {
+        "n": 600,
+        "bleu": 24.800864438800904,
+        "chrf_pp": 44.78759187420044,
+        "modern_percent": 79.83333333333333,
+        "mean_modern_probability": 0.683842221384723,
+        "source_cosine": 0.7330368161201477,
+        "reference_cosine": 0.7005236744880676,
+        "copy_percent": 3.5000000000000004,
+        "archaic_percent": 0.0,
+        "source_archaic_n": 137,
+        "marker_retention_percent": 0.0,
+        "word_length_ratio": 1.0082926829268293
+      },
+      "by_play": {
+        "romeojuliet": {
+          "n": 300,
+          "bleu": 27.50207034085425,
+          "chrf_pp": 47.43999762067517,
+          "modern_percent": 83.0,
+          "mean_modern_probability": 0.7031042355946592,
+          "source_cosine": 0.7365545034408569,
+          "reference_cosine": 0.7130365371704102,
+          "copy_percent": 3.3333333333333335,
+          "archaic_percent": 0.0,
+          "source_archaic_n": 81,
+          "marker_retention_percent": 0.0,
+          "word_length_ratio": 1.0051612903225806
+        },
+        "tempest": {
+          "n": 300,
+          "bleu": 21.95308210452221,
+          "chrf_pp": 42.26560978364846,
+          "modern_percent": 76.66666666666667,
+          "mean_modern_probability": 0.6645802071747866,
+          "source_cosine": 0.7295190691947937,
+          "reference_cosine": 0.6880108714103699,
+          "copy_percent": 3.6666666666666665,
+          "archaic_percent": 0.0,
+          "source_archaic_n": 56,
+          "marker_retention_percent": 0.0,
+          "word_length_ratio": 1.0114754098360657
+        }
+      }
+    },
+    "reference": {
+      "all": {
+        "n": 600,
+        "bleu": 100.00000000000004,
+        "chrf_pp": 100.0,
+        "modern_percent": 83.33333333333334,
+        "mean_modern_probability": 0.7265490410735259,
+        "source_cosine": 0.6345223188400269,
+        "reference_cosine": 1.0,
+        "copy_percent": 2.0,
+        "archaic_percent": 0.0,
+        "source_archaic_n": 137,
+        "marker_retention_percent": 0.0,
+        "word_length_ratio": 0.9951219512195122
+      },
+      "by_play": {
+        "romeojuliet": {
+          "n": 300,
+          "bleu": 100.00000000000004,
+          "chrf_pp": 100.0,
+          "modern_percent": 80.33333333333333,
+          "mean_modern_probability": 0.7064800319234806,
+          "source_cosine": 0.6568337082862854,
+          "reference_cosine": 1.0,
+          "copy_percent": 2.0,
+          "archaic_percent": 0.0,
+          "source_archaic_n": 81,
+          "marker_retention_percent": 0.0,
+          "word_length_ratio": 0.9629032258064516
+        },
+        "tempest": {
+          "n": 300,
+          "bleu": 100.00000000000004,
+          "chrf_pp": 100.0,
+          "modern_percent": 86.33333333333333,
+          "mean_modern_probability": 0.7466180502235712,
+          "source_cosine": 0.6122109889984131,
+          "reference_cosine": 1.0,
+          "copy_percent": 2.0,
+          "archaic_percent": 0.0,
+          "source_archaic_n": 56,
+          "marker_retention_percent": 0.0,
+          "word_length_ratio": 1.0278688524590165
+        }
+      }
+    }
+  },
+  "paired_differences": {
+    "bart_raw_minus_copy": {
+      "chrf_pp": {
+        "difference": 4.053853482874558,
+        "ci95": [
+          3.0562609570539934,
+          5.078564572354647
+        ]
+      },
+      "modern_percent": {
+        "difference": 49.00000000000001,
+        "ci95": [
+          44.83333333333333,
+          53.16666666666666
+        ]
+      }
+    },
+    "bart_filtered_minus_copy": {
+      "chrf_pp": {
+        "difference": 4.771048346334112,
+        "ci95": [
+          3.8806547493944747,
+          5.676830379014082
+        ]
+      },
+      "modern_percent": {
+        "difference": 49.50000000000001,
+        "ci95": [
+          45.33333333333333,
+          53.50416666666664
+        ]
+      }
+    },
+    "llama_minus_copy": {
+      "chrf_pp": {
+        "difference": 6.115265293537043,
+        "ci95": [
+          4.823049782326921,
+          7.377271940617343
+        ]
+      },
+      "modern_percent": {
+        "difference": 61.00000000000001,
+        "ci95": [
+          56.99583333333334,
+          64.99999999999999
+        ]
+      }
+    },
+    "gemma_minus_copy": {
+      "chrf_pp": {
+        "difference": 7.858249270533086,
+        "ci95": [
+          6.5653308853778976,
+          9.152942019911068
+        ]
+      },
+      "modern_percent": {
+        "difference": 65.16666666666666,
+        "ci95": [
+          61.33333333333333,
+          68.83333333333334
+        ]
+      }
+    },
+    "bart_filtered_minus_bart_raw": {
+      "chrf_pp": {
+        "difference": 0.7171948634595537,
+        "ci95": [
+          0.0466952676028022,
+          1.4629351143558162
+        ]
+      },
+      "modern_percent": {
+        "difference": 0.5,
+        "ci95": [
+          -1.9999999999999858,
+          3.1666666666666643
+        ]
+      }
+    },
+    "gemma_minus_llama": {
+      "chrf_pp": {
+        "difference": 1.7429839769960438,
+        "ci95": [
+          0.6960107268458128,
+          2.793724317424113
+        ]
+      },
+      "modern_percent": {
+        "difference": 4.166666666666657,
+        "ci95": [
+          0.5,
+          8.0
+        ]
+      }
+    }
+  },
+  "generation_diagnostics": {
+    "bart_raw": {
+      "empty_outputs": 0,
+      "token_limit_hits": 0,
+      "max_generated_tokens": 75
+    },
+    "bart_filtered": {
+      "empty_outputs": 0,
+      "token_limit_hits": 0,
+      "max_generated_tokens": 69
+    },
+    "llama": {
+      "empty_outputs": 0,
+      "token_limit_hits": 0,
+      "max_generated_tokens": 82
+    },
+    "gemma": {
+      "empty_outputs": 1,
+      "token_limit_hits": 0,
+      "max_generated_tokens": 64
+    }
+  },
+  "bootstrap_samples": 2000,
+  "bootstrap_seed": 266,
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+  "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+  "meaning_model": "sentence-transformers/all-mpnet-base-v2",
+  "meaning_model_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "archaic_pattern": "\\b(?:thou|thee|thy|thine|ye|hath|doth|dost|art|shalt|wilt|wherefore|ere|hither|thither|whence|hast)\\b",
+  "normalization": "NFKC, whitespace and straight quotes for all systems and references",
+  "bart_normalized_output_agreement_percent": 64.16666666666667
+}
